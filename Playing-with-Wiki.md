@@ -2,7 +2,7 @@
 
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as paragraphs. To create a paragraph, simply create a block of text that is not separated by one or more blank lines. **Blocks** of text separated by one or more blank lines will be parsed as paragraphs. <https://github.com/> 
 
-[[Code Link|/Sub/Reset-app-IR-recs.txt]]
+[Code Link](https://github.com/osu-cws/map/blob/master/Sub/Reset-app-IR-recs.txt)
 
 To create a paragraph, simply create a block of text that is not separated by one or more blank lines. Blocks of text separated by one or more blank lines will be parsed as 
 
